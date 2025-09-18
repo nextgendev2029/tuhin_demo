@@ -1,3 +1,4 @@
 # tuhin_demo
-this is my first git repository
-author-Tuhin Mondal
+this is my first Git repository.
+<br>
+Author-Tuhin Mondal
